@@ -6,3 +6,4 @@
 
 
 ## instructions
+smash avocado and add lemon and salt 
